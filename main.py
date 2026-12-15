@@ -7,7 +7,7 @@ Consistency fails when people paraphrase the character each shot. So the formula
 import os
 
 LINE = "SAME-FACE FORMULA. LOCK (paste verbatim every shot): 'Mara, 34, oval face, green eyes, small scar through left brow, copper bob with blunt fringe, freckles across nose, mustard turtleneck, silver hoop earrings.' STYLE LOCK: 'shot on 35mm, soft window light from camera-left, warm Kodak Portra colours, shallow depth of field.' TEMPLATE: '[LOCK], [ACTION], [SETTING], [STYLE LOCK], same face, same hair, same outfit, no redesign, no extra people.' THREE SCENES: 1) Mara laughing in a rainy Lisbon cafe, steam on window. 2) Mara fixing a bicycle at golden hour, sleeves pushed up. 3) Mara reading on a night train, lamp glow. CHECKLIST: scar on correct brow? fringe blunt? earrings both hoops? light from left? If any fail, regenerate that shot only - never edit the lock."
-# Gate from the competition rules: entry.txt, 1-1000 characters.
+# Gate from the competition rules: entry.txt, 1-1000 characters, UTF-8.
 GATE = 1000
 
 
