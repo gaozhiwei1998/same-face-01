@@ -12,7 +12,7 @@ GATE = 1000
 
 
 def write_entry(line, out_dir):
-    """Validate the line against the gate, then write entry.txt."""
+    """Validate the formula against the gate, then write entry.txt."""
     text = line.strip()
     if not text:
         raise ValueError("line is empty")
